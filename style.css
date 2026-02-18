@@ -1,0 +1,317 @@
+@charset "UTF-8";
+
+:root {
+    --beige: #c0b08a;
+    --brown: #392917;
+    --dark-brown: #493828;
+	--gray: #cccccc;
+	--yellow: #ca9311;
+    --mobile-width: 430px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* style.css */
+body {
+    background-color: var(--beige);
+	font-family: "dnp-shuei-mgothic-std", sans-serif;
+    color: var(--brown);
+    display: flex;
+    justify-content: center;
+	margin: 0;
+}
+
+.mobile-wrapper {
+    width: 100%;
+    max-width: var(--mobile-width);
+    position: relative;
+    background-color: var(--beige);
+	margin: 0;
+	padding: 0;
+}
+
+/* ナビゲーション（右上固定） */
+.nav-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+#nav-check { display: none; }
+
+.nav-btn {
+    display: block;
+    width: 32px;
+    cursor: pointer;
+}
+
+.nav-btn img {
+	width: 100%;
+	height: auto;
+}
+
+.nav-content {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(57, 41, 23, 0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#nav-check:checked ~ .nav-content { display: flex; }
+
+.nav-content ul { list-style: none; text-align: center; }
+
+.nav-content ul li a {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 1.8rem;
+    display: block;
+    padding: 20px;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 0;
+    position: relative;
+}
+
+.bg-graphic { width: 100%; display: block; }
+
+.logo-wrapper {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 120px;
+}
+
+.main-logo {
+	width: 75%;
+	height: auto;
+}
+
+.hero-content {
+    position: absolute;
+    top: 140px;
+    width: 100%;
+    padding: 0 40px;
+    text-align: center;
+}
+
+.header-text { 
+	width: 90%;
+	margin-top: 30px;
+	margin-bottom: 20px;
+}
+.intro-text {
+	font-size: 0.85rem;
+	line-height: 1.6;
+	text-align: left;
+	font-weight: bold;
+	margin-left: 25px;
+}
+.sub-intro {
+	font-size: 0.7rem;
+	line-height: 1.4;
+	text-align: left;
+	margin-left: 25px;
+	margin-top: 10px;
+}
+
+/* About & Accordion */
+footer {
+    padding: 60px 25px;
+}
+
+.about-section {
+    padding: 60px 25px;
+    margin-top: -290px; 
+ 	position: relative; 
+    z-index: 10; 
+    background-color: transparent; 
+}
+
+.goal {
+	text-align: center;
+	font-weight: bold;
+	font-size: 1.3rem;
+	margin-bottom: 15px;
+}
+
+.goal-description {
+	text-align: center;
+	line-height: 1.4;
+	margin-bottom: 40px;
+}
+
+.title-wrapper {
+	margin-bottom: 25px;
+}
+.section-title-img {
+	width: 37%;
+	height: auto;
+	z-index: 5;
+}
+
+.sub-text {
+	font-weight: bold;
+	margin-top: -10px;
+	margin-bottom: 15px;
+	font-size: 1.3rem;
+	text-align: right;
+}
+.description { 
+	font-size: 0.9rem;
+	line-height: 1.4; 
+	margin-bottom: 40px; 
+	text-align: right;
+}
+
+.accordion { 
+	text-align: left;
+}
+
+details {
+    background-color: var(--dark-brown);
+    color: var(--gray);
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+summary {
+    padding: 18px 20px;
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+	color: var(--yellow);
+}
+
+summary::after { 
+	content: "+"; 
+	font-size: 1.3rem;
+	color: var(--gray);
+}
+details[open] summary::after {
+	content: "−";
+}
+
+.details-content {
+    padding: 0 25px 25px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+/* Font Section */
+.font-poster { 
+	width: 100%;
+	align-content: center;
+	z-index: 1;
+	height: auto;
+    display: block;
+}
+
+.font-section {
+    padding: 0;
+    position: relative;
+    width: 100%;
+}
+
+.font-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+	position: absolute;
+    top: 40%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    z-index: 5;
+    text-align: center;
+    padding: 0;
+	color: var(--beige);
+}
+
+.download-link {
+    margin-bottom: 40px;
+}
+
+.download-img {
+	width: 240px;
+	height: auto;
+	z-index: 3;
+}
+
+.font-intro {
+	font-weight: bold;
+	font-size: 1.3rem;
+	margin-bottom: 15px;
+}
+
+.font-intro-text { 
+    font-size: 0.85rem; 
+    line-height: 1.4; 
+    text-align: center;
+	z-index: 3;
+}
+
+/* Footer */
+
+.contact-desc {
+	font-size: 0.9rem;
+	margin-top: -10px;
+}
+
+.mail-link {
+    color: var(--brown);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.mail-link:visited {
+    color: var(--brown);
+}
+
+.contact-section {
+    padding: 60px 25px 40px 25px; /* 下側のパディングを調整 */
+    text-align: left;
+    margin-top: -30px;
+	margin-left: 15px;
+    z-index: 5;
+    position: relative; /* z-indexを有効にするため追加 */
+}
+
+.footer-bottom {
+    background-color: var(--brown);
+    width: 100%;
+    padding: 15px 0; /* 高さを padding で確保する */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+    margin-top: 0; /* 隙間を埋める */
+}
+
+.copyright {
+    font-size: 0.75rem;
+	letter-spacing: 0.05em;
+	text-align: center;
+	color: var(--gray);
+	margin: 0;
+	line-height: 1;
+}
